@@ -1,0 +1,15 @@
+package com.attendance.management.dto.response;
+
+import com.attendance.management.enums.UserRole;
+import lombok.Builder;
+import lombok.Data;
+
+@Data
+@Builder
+public class UserResponseDto {
+    private Long id;
+    private String name;
+    private String email;
+    private UserRole userRole;
+    private String projectName;
+}
